@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="AnythingLLM 2026 logo" width="96"></p>
 <h1 align="center">AnythingLLM 2026</h1>
 <p align="center">Local-first AI workspace for Windows: chat with your documents, run local LLMs and build agents on your own machine</p>
+<p align="center"><b>AnythingLLM 2026 1.21.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -146,6 +147,14 @@ Yes. The download page offers AnythingLLMDesktop-Arm64.exe alongside the x64 ins
 Chroma shut down its hosted cloud service at the end of 2026, so the chromacloud vector database provider was removed. Self-hosted Chroma still works. If you used Chroma Cloud, switch to another vector database and re-embed your documents.
 
 </details>
+
+<details>
+<summary>Where can I download AnythingLLM 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the AnythingLLM 2026 1.21.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: anythingllm 2026 free download, anythingllm 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
