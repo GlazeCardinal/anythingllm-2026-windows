@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_anythingllm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 AnythingLLM is an open-source AI workspace from Mintplex Labs that turns a folder of documents into a private chatbot. The desktop build is a single-player app for Windows, macOS and Linux: you install it, point it at a workspace, drop in PDFs, DOCX files, spreadsheets or links, and then ask questions with citations back to the source. Version 1.21.0 shipped on 11 December 2026 and is published at github.com/Mintplex-Labs/anything-llm under the MIT license.
@@ -29,7 +29,7 @@ The 1.21.0 release focuses on the multi-user Docker edition: custom roles with p
 ![AnythingLLM Setup Windows installer progress window with the installing status bar and the AnythingLLM product name](screenshots/anythingllm-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_anythingllm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -164,7 +164,7 @@ Use the download button on this page — it opens the AnythingLLM 2026 1.21.0 of
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_anythingllm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
