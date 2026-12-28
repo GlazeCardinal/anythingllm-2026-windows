@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="AnythingLLM 2026 logo" width="96"></p>
 <h1 align="center">AnythingLLM 2026</h1>
 <p align="center">Local-first AI workspace for Windows: chat with your documents, run local LLMs and build agents on your own machine</p>
-<p align="center"><b>AnythingLLM 2026 1.21.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>AnythingLLM 2026 1.21.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.21.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -22,33 +24,34 @@ The 1.21.0 release focuses on the multi-user Docker edition: custom roles with p
 
 ## Screenshots
 
-![AnythingLLM desktop chat with a workspace thread answering a support question, workspace list and search in the left sidebar](screenshots/anythingllm_chat_ui.jpg)
+![AnythingLLM desktop chat with a workspace thread answering a support question, workspace list and search in the left sidebar](screenshots/anythingllm-2026-1.jpg)
 
-![AnythingLLM Setup Windows installer progress window with the installing status bar and the AnythingLLM product name](screenshots/anythingllm_windows_setup.jpg)
+![AnythingLLM Setup Windows installer progress window with the installing status bar and the AnythingLLM product name](screenshots/anythingllm-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Built-in local LLM engine:** The desktop app bundles a local inference stack powered by Lemonade and llama.cpp. Pick a model from the built-in list, download it into the storage folder and chat without installing Ollama or pulling containers. NVIDIA CUDA and AMD or Intel Vulkan runtimes are installed during setup for GPU acceleration.
-
 - **Document chat with citations:** Upload PDF, TXT, DOCX, CSV, spreadsheets, audio and more into a workspace and AnythingLLM embeds them into a vector database. Answers come back in chat mode with cited snippets from your files, or in query mode as a single aggregate reply. Drag and drop files straight into a thread for full-text insertion.
-
 - **Agents and built-in skills:** Type @agent to start an agent session. Built-in skills cover web browsing, web scraping, context search, SQL against uploaded databases, file system access, document generation, Gmail and Google Calendar. Intelligent tool selection keeps token use down when many skills are enabled, and custom skills can be dropped into the plugins folder.
-
 - **No-code Agent Flows and scheduled jobs:** Agent Flows is a block editor for multi-step automations: scrape a page, call an API, run an LLM instruction, read and write local files. Scheduled jobs run any prompt or agent on a cron schedule through the cron builder, so recurring reports and checks happen without you opening the app.
-
 - **Model router and memories:** The model router sends a conversation to a specific provider and model based on rules you define; 1.21.0 adds OR conditions so a rule can match when any condition is true. Memories let the model keep facts about you or the workspace, either added by you or pinned automatically.
-
 - **Many providers, one workspace:** Connect OpenAI, Anthropic, Gemini, DeepSeek, Mistral, Groq, OpenRouter, Together, Bedrock, Azure, xAI, NVIDIA NIM, LM Studio, Ollama, LocalAI, KoboldCPP or any OpenAI-compatible endpoint. Embedders, speech-to-text, text-to-speech and vector databases are configured separately, so you can mix local and cloud parts freely.
-
 - **Multimodal and voice:** Supports vision models for image input, browser-based speech-to-text with the Whisper model, and text-to-speech through the operating system, OpenAI voice or ElevenLabs. OpenAI voice in 1.21.0 uses the Realtime API and caches played-back audio on disk.
-
 - **Portable storage you can move:** All data lives in one folder: the SQLite database, LanceDB vector store, parsed documents, downloaded models, plugins and logs. New in 1.21.0, the storage folder can be moved to another local drive from Settings > Admin > General Settings, and a fresh Windows install asks for the location up front.
 
-## How it works
+## What's new in 1.21.0
+
+- **Built-in local LLM engine**
+- **Document chat with citations**
+- **Agents and built-in skills**
+- **No-code Agent Flows and scheduled jobs**
+
+## How to install
 
 1. Download the Windows installer for your architecture from the official site: AnythingLLMDesktop.exe for x64 or AnythingLLMDesktop-Arm64.exe for ARM64. Both target Windows 10 and 11 Home or Professional.
 2. Run the installer and choose Current User, not All Users. Without changes the app installs into your user profile; new installs then open a Choose Storage Location step where you pick an empty local folder for models and data.
@@ -163,6 +166,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: anythingllm 2026 · anythingllm 2026 free download · anythingllm 2026 full version · anythingllm 2026 offline installer · anythingllm 2026 windows 11 · anythingllm 2026 windows 10 · anythingllm 2026 setup · anythingllm 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
