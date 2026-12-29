@@ -34,7 +34,6 @@ The 1.21.0 release focuses on the multi-user Docker edition: custom roles with p
 
 ## Features
 
-
 - **Built-in local LLM engine:** The desktop app bundles a local inference stack powered by Lemonade and llama.cpp. Pick a model from the built-in list, download it into the storage folder and chat without installing Ollama or pulling containers. NVIDIA CUDA and AMD or Intel Vulkan runtimes are installed during setup for GPU acceleration.
 - **Document chat with citations:** Upload PDF, TXT, DOCX, CSV, spreadsheets, audio and more into a workspace and AnythingLLM embeds them into a vector database. Answers come back in chat mode with cited snippets from your files, or in query mode as a single aggregate reply. Drag and drop files straight into a thread for full-text insertion.
 - **Agents and built-in skills:** Type @agent to start an agent session. Built-in skills cover web browsing, web scraping, context search, SQL against uploaded databases, file system access, document generation, Gmail and Google Calendar. Intelligent tool selection keeps token use down when many skills are enabled, and custom skills can be dropped into the plugins folder.
@@ -158,7 +157,6 @@ Use the download button on this page — it opens the AnythingLLM 2026 1.21.0 of
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -166,9 +164,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_anythingllm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: anythingllm 2026 · anythingllm 2026 free download · anythingllm 2026 full version · anythingllm 2026 offline installer · anythingllm 2026 windows 11 · anythingllm 2026 windows 10 · anythingllm 2026 setup · anythingllm 2026 x64*
 
 ## Credits
 
